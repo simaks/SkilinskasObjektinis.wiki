@@ -1,4 +1,4 @@
-## Singleton design pattern
+## "Singleton" šablonas
 
     public class Logger {
         private final static Logger instance = new Logger();
