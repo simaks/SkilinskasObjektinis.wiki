@@ -1,3 +1,3 @@
-## Facade design pattern
+## "Facade " šablonas
 
-Facade design pattern was used for main game controller. All we do is provide him some players and call gameRun() function.
+Facade šablonas buvi panaudotas žaidimo eigos valdymui. Viskas ką mes darome tai pateikiam jam žaidėjus ir iškviečiame "gameRun()" funkciją.
