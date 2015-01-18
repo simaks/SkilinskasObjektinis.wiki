@@ -74,3 +74,6 @@ Abu tipai turi tuos pačius "Player" interfeiso metodus kurie realizuoti skirtin
             }
         }
     }
+
+## "Iterator" šablonas
+Žaidėjų grupės formavimui panaudotas "iterator" šablonas. Jis priima skirtingai pateiktus žaidėjų sąrašus ir naudodamas iteratorių juos visus gali pateikti sujungtus į vieną sąrašą ArrayList pavidalu.
