@@ -1,9 +1,9 @@
 ## "Factory" šablonas
 
-[Player.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/Player.java)
-[HumanPlayer.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/HumanPlayer.java)
-[RobotPlayer.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/RobotPlayer.java)
-[PlayerFactory.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/PlayerFactory.java)
+* [Player.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/Player.java)
+* [HumanPlayer.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/HumanPlayer.java)
+* [RobotPlayer.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/RobotPlayer.java)
+* [PlayerFactory.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/PlayerFactory.java)
 
 Factory šablonas panaudotas skirtingiems žaidėjų tipams realizuoti.
 Šiuo metu realizuoti du žaidėjų tipai. Vienas žaidėjo tipas yra žmogus kurio eilei atėjus konsolė paprašo įvesti spėjamą raidę. Kitas tipas robotas kuris automatiškai spėja atsitiktinę raidę.
