@@ -12,5 +12,10 @@ Abu tipai turi tuos pačius "Player" interfeiso metodus kurie realizuoti skirtin
 
 ## "Iterator" šablonas
 
-* [PlayerIterator.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/PlayerIterator.java)
+* [PlayerIterator.java]
+* [RobotPlayers.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/RobotPlayers.java)
+* [HumanPlayers.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/HumanPlayers.java)
+* [PlayerContainer.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/PlayerContainer.java)
+
+(https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/PlayerIterator.java)
 Žaidėjų grupės formavimui panaudotas "iterator" šablonas. Jis priima skirtingai pateiktus žaidėjų sąrašus ir naudodamas iteratorių juos visus gali pateikti sujungtus į vieną sąrašą ArrayList pavidalu.
