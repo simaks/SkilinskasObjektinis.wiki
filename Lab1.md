@@ -4,5 +4,5 @@
 
 ![](http://i60.tinypic.com/nf1apd.png)
 
-Singleton šablono tikslas yra užtikrinti, kad klasė turėtų tik vieną klasės objektą (angl. instance) bei šio klasės objekto pasiekiamumą globaliu lygiu. Tokiu būdu galima tikėtis greitesnio vykdymo laiko kreipiantis į klasės objektą pakankamai dažnai. Realiuojant Singleton šabloną pati klasė rūpinasi savo klasės objekto sukūrimu ir gyvavimo laiku. 
-Nors Singleton šablonas ganėtinai populiarus, yra tam tikrų trūkumų, pvz.: sudėtingas testavimas, priklausomybių slėpimas.
+Singleton šablono tikslas yra užtikrinti, kad klasė turėtų tik vieną klasės objektą bei šio klasės objekto pasiekiamumą globaliu lygiu. Tokiu būdu galima tikėtis greitesnio vykdymo laiko kreipiantis į klasės objektą pakankamai dažnai. Realiuojant Singleton šabloną pati klasė rūpinasi savo klasės objekto sukūrimu ir gyvavimo laiku. 
+Čia singleton panaudotas logger klasėje, kuri pasiekiama keliuose kituose objektuose.
