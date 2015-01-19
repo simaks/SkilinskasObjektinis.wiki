@@ -1,5 +1,7 @@
 ## "Factory" šablonas
 
+![](http://i58.tinypic.com/16a14xs.png)
+
 * [Player.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/Player.java)
 * [HumanPlayer.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/HumanPlayer.java)
 * [RobotPlayer.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/RobotPlayer.java)
