@@ -5,4 +5,4 @@ Tai yra žaidimo "atspėk žodį" programa. Parenkamas atsitiktinis žodis iš �
 * [Lab3](https://github.com/simaks/SkilinskasObjektinis/wiki/Lab3)
 * [Lab4](https://github.com/simaks/SkilinskasObjektinis/wiki/Lab4)
 
-![Class diagram](http://i57.tinypic.com/2iqz489.png)
+![Class diagram](http://i62.tinypic.com/fz3nmt.png)
