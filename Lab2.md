@@ -14,6 +14,8 @@ Abu tipai turi tuos pačius "Player" interfeiso metodus kurie realizuoti skirtin
 
 ## "Iterator" šablonas
 
+![](http://i60.tinypic.com/35aipw1.png)
+
 * [PlayerIterator.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/PlayerIterator.java)
 * [RobotPlayers.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/RobotPlayers.java)
 * [HumanPlayers.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/HumanPlayers.java)
