@@ -1,6 +1,6 @@
 ## "Chain of responsibility"
 
-![](http://i62.tinypic.com/28i0vi0.png)
+![](http://i58.tinypic.com/2ryge2e.png)
 
 Chain of responsibility šablonas atskiria pranešėją nuo gavėjo duodamas kitiems objektams (gavėjams) priimti pranešimą. Gautas pranešimas siunčiamas objektų grandine tol, kol yra apdorojamas. Čia panaudotas vietoje if-else salygos. Suranda tinkamą žaidėjo konstruktorių pagal pateiktą tipą. 
 
