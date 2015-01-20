@@ -1,5 +1,11 @@
 ## "Chain of responsibility"
 
+* [PlayerChain.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/PlayerChain.java)
+* [createHumanPlayer.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/createHumanPlayer.java)
+* [createNullPlayer.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/createNullPlayer.java)
+* [createRobotPlayer.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/createRobotPlayer.java)
+* [createSmartRobotPlayer.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/createSmartRobotPlayer.java)
+
 ![](http://i58.tinypic.com/2ryge2e.png)
 
 Chain of responsibility šablonas atskiria pranešėją nuo gavėjo duodamas kitiems objektams (gavėjams) priimti pranešimą. Gautas pranešimas siunčiamas objektų grandine tol, kol yra apdorojamas. Čia panaudotas vietoje if-else salygos. Suranda tinkamą žaidėjo konstruktorių pagal pateiktą tipą. 
