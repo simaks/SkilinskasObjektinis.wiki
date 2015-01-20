@@ -10,7 +10,7 @@
 
 Chain of responsibility šablonas atskiria pranešėją nuo gavėjo duodamas kitiems objektams (gavėjams) priimti pranešimą. Gautas pranešimas siunčiamas objektų grandine tol, kol yra apdorojamas. Čia panaudotas vietoje if-else salygos. Suranda tinkamą žaidėjo konstruktorių pagal pateiktą tipą. 
 
-## Adapter šablonas
+## "Adapter" šablonas
 
 * [SmartRobotPlayerAdapter.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/SmartRobotPlayerAdapter.java)
 * [SmartRobot.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/SmartRobot.java)
