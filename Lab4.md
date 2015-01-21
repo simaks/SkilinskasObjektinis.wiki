@@ -26,3 +26,9 @@ Adapter šablonas panaudotas naujam roboto tipui SmartRobot sukurti ir pritaikyt
 * [NullPlayer.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/NullPlayer.java)
 
 Panaudotas, kai blogai nurodomas tipas PlayerFactory.getPlayer() metodui.
+
+## "Proxy" šablonas
+
+![](http://i58.tinypic.com/v63g5z.png)
+
+Šablonas panaudotas "Dictionary" pasiekimo srautą nukreipti per "DicionaryProxy" objektą.
