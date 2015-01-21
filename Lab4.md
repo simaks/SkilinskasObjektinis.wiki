@@ -29,6 +29,11 @@ Panaudotas, kai blogai nurodomas tipas PlayerFactory.getPlayer() metodui.
 
 ## "Proxy" šablonas
 
+* [DictionaryProxy.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/DictionaryProxy.java)
+* [Dictionary.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/Dictionary.java)
+* [GetDictionaryData.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/GetDictionaryData.java)
+* [SmartRobot.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/SmartRobot.java)
+
 ![](http://i58.tinypic.com/v63g5z.png)
 
 Šablonas panaudotas "Dictionary" pasiekimo srautą nukreipti per "DicionaryProxy" objektą. Taip pat apriboti metodų pasiekiamumą ir matomumą su GetDictionaryData interfeisu.
