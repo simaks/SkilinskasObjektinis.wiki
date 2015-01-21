@@ -37,3 +37,10 @@ Panaudotas, kai blogai nurodomas tipas PlayerFactory.getPlayer() metodui.
 ![](http://i58.tinypic.com/v63g5z.png)
 
 Šablonas panaudotas "Dictionary" pasiekimo srautą nukreipti per "DicionaryProxy" objektą. Taip pat apriboti metodų pasiekiamumą ir matomumą su GetDictionaryData interfeisu.
+
+## Dependency injection
+
+* [DictionaryProxy.java](https://github.com/simaks/SkilinskasObjektinis/blob/master/src/wordguess/DictionaryProxy.java)
+
+"DicionaryProxy" pats nesukurs jokių objetų, o reikiamą Dictionary objektą gaus kaip konstruktoriaus parametrą.
+Tokią klasę testuoti paprasčiau naudojant "mock'us".
